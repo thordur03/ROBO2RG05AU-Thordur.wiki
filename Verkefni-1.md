@@ -1,5 +1,12 @@
 # Hluti 1
 ![Diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/Verkefni-1a.png)
+## sudo kóði
+```
+for(i<6){
+drive(forward)
+drive(bacward)
+}
+```
 ```cpp
 #pragma config(Motor,  port1,           rightMotor,    tmotorNormal, openLoop)
 #pragma config(Motor,  port10,           leftMotor,     tmotorNormal, openLoop)
@@ -27,8 +34,20 @@ task main()
 }
 
 ```
+[Hluti 1 video (fjarstýring aftengist)](https://www.youtube.com/watch?v=A8cI_k5jmso)
 # Hluti 2
 ![Diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/Verkefni-1b.png)
+## Sudo Kóði
+```
+for(i<6){
+while(rencoder<basedist){
+drive(forward)
+}
+while(rencoder<basedist){
+drive(bacward)
+}
+}
+```
 ```cpp
 #pragma config(Sensor, dgtl3,  rightEncoder,        sensorQuadEncoder)
 #pragma config(Sensor, dgtl5,  leftEncoder,         sensorQuadEncoder)
@@ -85,6 +104,7 @@ task main()
 }
 
 ```
+[Hluti 2 video](https://www.youtube.com/watch?v=HtBeOwotEMo)
 # Hluti 3
 
 ```cpp
@@ -157,3 +177,4 @@ task main()
 }
 
 ```
+[Hluti 3 Video](https://www.youtube.com/watch?v=K4N81cvqtrg)
