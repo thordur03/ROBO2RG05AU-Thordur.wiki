@@ -38,7 +38,9 @@ task main()
 ```
 [Hluti 1 video (fjarstýring aftengist)](https://www.youtube.com/watch?v=A8cI_k5jmso)
 # Hluti 2
-![Diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/Verkefni-1b.png)
+
+<img src="https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/Verkefni-1b.png" alt="Diagram" width="50%"/>  
+
 ## Sudo Kóði
 ```
 for(i<6){
@@ -107,8 +109,12 @@ task main()
 
 ```
 [Hluti 2 video](https://www.youtube.com/watch?v=HtBeOwotEMo)
+
 # Hluti 3
-![Diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/hluti3.drawio.png)
+
+<img src="https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/hluti3.drawio.png" alt="Diagram" width="50%"/>  
+
+
 ```cpp
 #pragma config(Sensor, dgtl3,  rightEncoder,        sensorQuadEncoder)
 #pragma config(Sensor, dgtl5,  leftEncoder,         sensorQuadEncoder)
