@@ -106,7 +106,7 @@ task main()
 ```
 [Hluti 2 video](https://www.youtube.com/watch?v=HtBeOwotEMo)
 # Hluti 3
-
+![Diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/hluti3.drawio.png)
 ```cpp
 #pragma config(Sensor, dgtl3,  rightEncoder,        sensorQuadEncoder)
 #pragma config(Sensor, dgtl5,  leftEncoder,         sensorQuadEncoder)
