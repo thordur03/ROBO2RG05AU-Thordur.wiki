@@ -139,3 +139,4 @@ task main()
 }
 
 ```
+[Verkefni 2 Hluti 2 video](https://www.youtube.com/watch?v=MLdehN4svSU&feature=youtu.be)
