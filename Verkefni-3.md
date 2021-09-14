@@ -1,4 +1,5 @@
 ## sudokóði
+[diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/verkefni-3.drawio.png)
 ```
 task checkSensor(){
     get light sensor values
@@ -124,3 +125,4 @@ task main ()
 
 }
 ```
+[Verkefni 3 video](https://youtu.be/OQAk5kAlg0Y)
