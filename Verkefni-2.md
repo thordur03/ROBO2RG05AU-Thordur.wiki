@@ -63,6 +63,7 @@ task main ()
 ```
 
 # Hluti 2
+![diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/verk2hluti1.drawio.png)
 ```cpp
 #pragma config(Sensor, dgtl3,  rightEncoder,        sensorQuadEncoder)
 #pragma config(Sensor, dgtl5,  leftEncoder,         sensorQuadEncoder)
