@@ -61,7 +61,7 @@ task main ()
 }
 
 ```
-[hluti 1 video](https://youtu.be/DmVrg3LHfSQ)
+[Hluti 1 video](https://youtu.be/DmVrg3LHfSQ)
 # Hluti 2
 ![diagram](https://github.com/thordur03/ROBO2RG05AU-Thordur/blob/main/Verkefni-1/verk2hluti1.drawio.png)
 ```cpp
@@ -139,4 +139,4 @@ task main()
 }
 
 ```
-[Verkefni 2 Hluti 2 video](https://www.youtube.com/watch?v=MLdehN4svSU&feature=youtu.be)
+[Hluti 2 video](https://www.youtube.com/watch?v=MLdehN4svSU&feature=youtu.be)
