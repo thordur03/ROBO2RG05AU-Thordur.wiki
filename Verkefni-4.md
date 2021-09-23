@@ -1,5 +1,6 @@
 
-sudo kóði cpp```
+sudo kóði 
+```
 lastTrun = "";
 task main(){
   while(true){
@@ -26,8 +27,9 @@ task main(){
 }
 
 ```
+
 Kóði
-cpp```
+```
 #pragma config(Sensor, in4,    lineFollowerRIGHT,   sensorLineFollower)
 #pragma config(Sensor, in2,    lineFollowerCENTER,  sensorLineFollower)
 #pragma config(Sensor, in3,    lineFollowerLEFT,    sensorLineFollower)
